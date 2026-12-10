@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from brain-games!")
+from .cli import welcome_user
+
+__all__ = ["welcome_user"]
