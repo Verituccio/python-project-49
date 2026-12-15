@@ -39,3 +39,5 @@ cd python-project-49
 
 
 [![asciicast](https://asciinema.org/a/FSvMPmj3DiDwDH3a.svg)](https://asciinema.org/a/FSvMPmj3DiDwDH3a)
+
+[![asciicast](https://asciinema.org/a/41asgopN2Ue601Dp.svg)](https://asciinema.org/a/41asgopN2Ue601Dp)
