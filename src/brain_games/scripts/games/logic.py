@@ -1,9 +1,8 @@
-from brain_games.cli import welcome_user
 
 
-def game(rule,answers,user_name):
+def game(rule, answers, user_name):
     print(rule)
-    for i in range(3):
+    for _ in range(3):
         question, correct_answer = answers()
         print(f'Question: {question}')
         answer = input("Your answer: ")

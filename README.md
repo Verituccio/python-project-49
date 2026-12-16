@@ -38,6 +38,9 @@ cd python-project-49
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
 
 
+Установка:
+[![asciicast](https://asciinema.org/a/k3gis0ejb0XFrI3c.svg)](https://asciinema.org/a/k3gis0ejb0XFrI3c)
+
 brain-even:
 [![asciicast](https://asciinema.org/a/FSvMPmj3DiDwDH3a.svg)](https://asciinema.org/a/FSvMPmj3DiDwDH3a)
 
