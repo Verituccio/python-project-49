@@ -38,6 +38,17 @@ cd python-project-49
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
 
 
+brain-even:
 [![asciicast](https://asciinema.org/a/FSvMPmj3DiDwDH3a.svg)](https://asciinema.org/a/FSvMPmj3DiDwDH3a)
 
+brain-calc:
 [![asciicast](https://asciinema.org/a/41asgopN2Ue601Dp.svg)](https://asciinema.org/a/41asgopN2Ue601Dp)
+
+brain-gcd:
+[![asciicast](https://asciinema.org/a/Ns7HJipOk3ECKf6M.svg)](https://asciinema.org/a/Ns7HJipOk3ECKf6M) (Упрощенная версия с максимумом - 25, в итоговой версии максимальное число - 100)
+
+brain-progression:
+[![asciicast](https://asciinema.org/a/Ns7HJipOk3ECKf6M.svg)](https://asciinema.org/a/Ns7HJipOk3ECKf6M)  (После теста шаг был увеличен с 4 до 8)
+
+brain-prime:
+[![asciicast](https://asciinema.org/a/aQVwTAnyt6k6S8AI.svg)](https://asciinema.org/a/aQVwTAnyt6k6S8AI)
