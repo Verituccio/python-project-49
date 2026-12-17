@@ -8,7 +8,7 @@ from .logic import game
 def answers():
     first = random.randint(0, 100)
     second = random.randint(0, 100)
-    question = f"{first}  {second}"
+    question = f"{first} {second}"
     while second != 0:
         temp = first
         first = second

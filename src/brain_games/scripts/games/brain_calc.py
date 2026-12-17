@@ -10,7 +10,7 @@ def answers():
     second = random.randint(1, 25)
     operations = ['+', '-', '*']
     operation = operations[random.randint(0, 2)]
-    question = f'{first}{operation}{second}'
+    question = f'{first} {operation} {second}'
     if operation == '+':
         correct_answer = first + second
     elif operation == '-':

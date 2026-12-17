@@ -10,6 +10,6 @@ def game(rule, answers, user_name):
             print("Correct!")
         elif answer != correct_answer:
             print(f"'{answer}' is the wrong answer ;(. The correct answer was '{correct_answer}'")
-            print(f"Let's try again, {user_name}")
+            print(f"Let's try again, {user_name}!")
             return
     print(f"Congratulations, {user_name}!")

@@ -18,7 +18,7 @@ def answers():
     for i in range(10):
         number = element(start, i, step)
         if i == miss:
-            question += "...  "
+            question += ".. "
             correct_answer = number
         else:
             question += str(number) + " "
